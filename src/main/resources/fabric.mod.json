@@ -7,6 +7,9 @@
 	"authors": [
 		"marky0"
 	],
+	"contact": {
+		"sources": "https://github.com/marky0-commit/InventoryLock"
+	},
 	"license": "MIT",
 	"environment": "client",
 	"entrypoints": {
