@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "inventorylock",
+	"version": "${version}",
+	"name": "InventoryLock",
+	"description": "Lock hotbar and inventory slots to prevent accidentally moving or dropping your items.",
+	"authors": [
+		"InventoryLock"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.inventorylock.client.InventoryLockClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "inventorylock.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

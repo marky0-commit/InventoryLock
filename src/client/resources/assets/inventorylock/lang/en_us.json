@@ -1,0 +1,18 @@
+{
+  "key.category.inventorylock.main": "InventoryLock",
+  "key.inventorylock.lock_slot": "Lock / Unlock Slot",
+  "key.inventorylock.open_config": "Open InventoryLock Settings",
+  "screen.inventorylock.config.title": "InventoryLock Settings",
+  "screen.inventorylock.config.color": "Lock Color",
+  "screen.inventorylock.config.show_icon": "Show Lock Icon",
+  "screen.inventorylock.config.show_border": "Show Slot Border",
+  "screen.inventorylock.config.tint_opacity": "Slot Tint Opacity: %s%%",
+  "screen.inventorylock.config.icon_position": "Icon Position",
+  "screen.inventorylock.config.play_sound": "Lock Sound",
+  "screen.inventorylock.config.persist_locks": "Remember Locked Slots",
+  "screen.inventorylock.config.clear_locks": "Unlock All Slots",
+  "screen.inventorylock.config.keybinds_hint": "Change keybinds in Options > Controls > Key Binds",
+  "message.inventorylock.locked": "Locked slot",
+  "message.inventorylock.unlocked": "Unlocked slot",
+  "message.inventorylock.cleared": "Unlocked all slots"
+}
